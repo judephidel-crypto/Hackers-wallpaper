@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PHIDEL CASTRO | Hacker Dashboard</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <main class="dashboard">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <div class="logo">
+                PHIDEL CASTRO
+                <small>ADVANCED SYSTEM INTERFACE</small>
+            </div>
+
+            <div class="system-status">
+                <span class="green-dot"></span>
+                SYSTEM ONLINE
+            </div>
+
+            <div class="clock">
+
+                <h2 id="clock">00:00:00</h2>
+
+                <p id="date">Loading date...</p>
+
+            </div>
+
+        </header>
+
+
+        <!-- WELCOME SECTION -->
+
+        <section class="welcome">
+
+            <p>SECURE CONNECTION ESTABLISHED</p>
+
+            <h1>WELCOME BACK, PHIDEL</h1>
+
+            <p>PERSONAL SYSTEM MONITORING CENTER</p>
+
+        </section>
+
+
+        <!-- STATISTICS -->
+
+        <section class="statistics">
+
+            <div class="panel">
+
+                <h3>CPU PERFORMANCE</h3>
+
+                <h2 id="cpu">0%</h2>
+
+                <p>PROCESSOR UTILIZATION</p>
+
+                <div class="progress">
+                    <div id="cpuBar"></div>
+                </div>
+
+            </div>
+
+
+            <div class="panel">
+
+                <h3>RAM UTILIZATION</h3>
+
+                <h2 id="ram">0%</h2>
+
+                <p id="ramDetails">MEMORY USAGE</p>
+
+                <div class="progress">
+                    <div id="ramBar"></div>
+                </div>
+
+            </div>
+
+
+            <div class="panel">
+
+                <h3>BATTERY STATUS</h3>
+
+                <h2 id="battery">--%</h2>
+
+                <p id="batteryStatus">CHECKING POWER</p>
+
+                <div class="progress">
+                    <div id="batteryBar"></div>
+                </div>
+
+            </div>
+
+
+            <div class="panel">
+
+                <h3>SYSTEM UPTIME</h3>
+
+                <h2 id="uptime">--</h2>
+
+                <p>TIME SINCE STARTUP</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- MAIN CONTENT -->
+
+        <section class="main-content">
+
+            <!-- SYSTEM TERMINAL -->
+
+            <div class="panel terminal-panel">
+
+                <div class="panel-heading">
+
+                    <h3>LIVE SYSTEM TERMINAL</h3>
+
+                    <span>LOCAL MONITOR</span>
+
+                </div>
+
+                <div id="terminal" class="terminal">
+
+                    <p>> Initializing system...</p>
+
+                    <p>> Loading system modules...</p>
+
+                    <p>> Establishing secure connection...</p>
+
+                    <p>> Welcome PHIDEL CASTRO.</p>
+
+                </div>
+
+                <div class="command-box">
+
+                    <input
+                        type="text"
+                        id="command"
+                        placeholder="Enter command..."
+                    >
+
+                    <button id="executeBtn">EXECUTE</button>
+
+                </div>
+
+            </div>
+
+
+            <!-- FILE MANAGER -->
+
+            <div class="panel file-panel">
+
+                <div class="panel-heading">
+
+                    <h3>FILE MANAGER</h3>
+
+                    <span>LOCAL INTERFACE</span>
+
+                </div>
+
+                <div class="file-grid">
+
+                    <div class="file" data-name="System Files">
+                        <span>📁</span>
+                        SYSTEM
+                    </div>
+
+                    <div class="file" data-name="Security Files">
+                        <span>📁</span>
+                        SECURITY
+                    </div>
+
+                    <div class="file" data-name="Network Files">
+                        <span>📁</span>
+                        NETWORK
+                    </div>
+
+                    <div class="file" data-name="User Files">
+                        <span>📁</span>
+                        USERS
+                    </div>
+
+                    <div class="file" data-name="Database">
+                        <span>💾</span>
+                        DATABASE
+                    </div>
+
+                    <div class="file" data-name="Configuration">
+                        <span>📄</span>
+                        CONFIG
+                    </div>
+
+                    <div class="file" data-name="System Logs">
+                        <span>📄</span>
+                        LOGS
+                    </div>
+
+                    <div class="file" data-name="Reports">
+                        <span>📄</span>
+                        REPORTS
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ACTIVITY LOG -->
+
+            <div class="panel">
+
+                <div class="panel-heading">
+
+                    <h3>SYSTEM ACTIVITY</h3>
+
+                    <span>LIVE</span>
+
+                </div>
+
+                <div id="activityLog" class="activity-log">
+
+                    <p>> System initialized.</p>
+
+                </div>
+
+            </div>
+
+
+            <!-- SECURITY -->
+
+            <div class="panel">
+
+                <div class="panel-heading">
+
+                    <h3>SECURITY CONTROL</h3>
+
+                    <span>PROTECTED</span>
+
+                </div>
+
+                <h2 class="secure" id="securityStatus">
+                    SECURE
+                </h2>
+
+                <p>LOCAL SYSTEM STATUS</p>
+
+                <div class="progress">
+
+                    <div style="width:100%"></div>
+
+                </div>
+
+                <button id="securityBtn">
+                    RUN SYSTEM CHECK
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <span>PHIDEL CASTRO © 2026</span>
+
+            <span>ADVANCED DIGITAL OPERATIONS</span>
+
+            <span class="online">● MONITORING ACTIVE</span>
+
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
